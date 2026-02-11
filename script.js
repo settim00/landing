@@ -51,7 +51,26 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Smooth Scroll
+    // Lenis Smooth Scroll Initialization
+    const lenis = new Lenis({
+        duration: 2, // Slower duration for more "fluid" feel
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // standard easing
+        direction: 'vertical',
+        gestureDirection: 'vertical',
+        smooth: true,
+        mouseMultiplier: 1,
+        smoothTouch: false,
+        touchMultiplier: 2,
+    });
+
+    function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+    }
+
+    requestAnimationFrame(raf);
+
+    // Anchor Links with Lenis
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
             e.preventDefault();
@@ -59,9 +78,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const targetElement = document.querySelector(targetId);
 
             if (targetElement) {
-                targetElement.scrollIntoView({
-                    behavior: 'smooth'
-                });
+                lenis.scrollTo(targetElement);
+
                 // Close mobile menu if open
                 if (window.innerWidth <= 768) {
                     navLinks.style.display = 'none';
@@ -119,4 +137,4 @@ if (contactForm) {
             });
     });
 }
-});
+
