@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImpiantiFacili - Sorridi di nuovo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12.5 0L23.3253 6.25V18.75L12.5 25L1.67468 18.75V6.25L12.5 0Z" fill="black" />
+                </svg>
+                <span>ImpiantiFacili</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#chi-siamo">Chi siamo</a>
+                <a href="#servizi">Servizi</a>
+                <a href="#recensioni">Recensioni</a>
+                <a href="#contatti" class="btn-outline">Contattaci</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Naviga verso il tuo nuovo sorriso</h1>
+                <p>La nostra clinica specializzata aiuta i pazienti a ritrovare la gioia di sorridere grazie a soluzioni
+                    implantari avanzate e indolori.</p>
+                <button class="btn-primary">Prenota una visita</button>
+            </div>
+            <div class="hero-image">
+                <!-- Using a placeholder div that mimics the "Positivus" megaphone style but with dental context if possible -->
+                <div class="hero-placeholder">
+                    <span>[Immagine 3D Dentista/Impianto]</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Logos -->
+        <div class="logos">
+            <div class="logo-item">STRAUMANN</div>
+            <div class="logo-item">NOBEL BIOCARE</div>
+            <div class="logo-item">DENTSPLY</div>
+            <div class="logo-item">INVISALIGN</div>
+            <div class="logo-item">ZIMMER</div>
+        </div>
+
+        <!-- Services -->
+        <section id="servizi" class="services">
+            <div class="services-header">
+                <div class="highlight-bg">Servizi</div>
+                <p>Offriamo una gamma completa di trattamenti per ripristinare la funzionalità e l'estetica della tua
+                    bocca.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="card card-light">
+                    <div class="card-content">
+                        <h3><span class="highlight-bg">Impianti</span></h3>
+                        <h3><span class="highlight-bg">Carico Immediato</span></h3>
+                        <div class="card-link">
+                            <div class="icon-circle">↗</div>
+                            <span>Scopri di più</span>
+                        </div>
+                    </div>
+                    <div class="card-icon">
+                        <img src="assets/images/implant-icon.png" alt="Implant" onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="card card-green">
+                    <div class="card-content">
+                        <h3><span class="highlight-bg">All-on-4</span></h3>
+                        <h3><span class="highlight-bg">Implantologia Totale</span></h3>
+                        <div class="card-link">
+                            <div class="icon-circle">↗</div>
+                            <span>Scopri di più</span>
+                        </div>
+                    </div>
+                    <div class="card-icon">
+                        <img src="assets/images/jaw-icon.png" alt="Jaw" onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="card card-dark">
+                    <div class="card-content">
+                        <h3>Protesi Fissa</h3>
+                        <h3>Su Impianti</h3>
+                        <div class="card-link">
+                            <div class="icon-circle" style="color:white">↗</div>
+                            <span>Scopri di più</span>
+                        </div>
+                    </div>
+                    <div class="card-icon">
+                        <img src="assets/images/crown-icon.png" alt="Crown" onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="card card-light">
+                    <div class="card-content">
+                        <h3><span class="highlight-bg">Igiene</span></h3>
+                        <h3><span class="highlight-bg">Prevenzione</span></h3>
+                        <div class="card-link">
+                            <div class="icon-circle">↗</div>
+                            <span>Scopri di più</span>
+                        </div>
+                    </div>
+                    <div class="card-icon">
+                        <img src="assets/images/clean-icon.png" alt="Clean" onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Team Placeholder -->
+        <section class="about" id="chi-siamo">
+            <div class="container" style="display:flex; justify-content:space-between; align-items:center;">
+                <div style="width:45%; margin-right:5%;">
+                    <h2>Il tuo sorriso è la nostra priorità</h2>
+                    <p>Il Dott. [Nome Cognome] e il suo team ti aspettano per valutare insieme la soluzione migliore per
+                        te.</p>
+                    <br>
+                    <button class="btn-primary">Leggi la storia</button>
+                </div>
+                <div class="hero-placeholder" style="width:50%; height:300px; background-color: var(--color-primary);">
+                    <span>[Foto Dottore]</span>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Reviews Section -->
+    <section id="recensioni" class="reviews" style="margin-top: 80px; margin-bottom: 80px;">
+        <div class="services-header">
+            <div class="highlight-bg">Dicono di noi</div>
+            <p>Le storie dei nostri pazienti che hanno ritrovato il sorriso.</p>
+        </div>
+        <div class="reviews-grid"
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+            <!-- Review 1 -->
+            <div class="card card-dark" style="border-radius: 45px; padding: 40px; position: relative;">
+                <div style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 20px;">★★★★★</div>
+                <p style="margin-bottom: 30px;">"Non credevo fosse possibile tornare a mangiare tutto con così tanta
+                    facilità. Il dottore è stato gentilissimo e il dolore inesistente."</p>
+                <div style="font-weight: 700; color: var(--color-primary);">Maria Rossi</div>
+                <div style="font-size: 0.9rem; opacity: 0.8;">Impianto All-on-4</div>
+            </div>
+            <!-- Review 2 -->
+            <div class="card card-light"
+                style="border-radius: 45px; padding: 40px; border: 2px solid var(--color-dark); box-shadow: 0 5px 0 var(--color-dark);">
+                <div style="color: var(--color-dark); font-size: 1.5rem; margin-bottom: 20px;">★★★★★</div>
+                <p style="margin-bottom: 30px;">"Professionalità e pulizia al top. Lo studio è moderno e mi hanno fatto
+                    sentire subito a mio agio. Consigliatissimo!"</p>
+                <div style="font-weight: 700;">Luca Bianchi</div>
+                <div style="font-size: 0.9rem; opacity: 0.8;">Igiene Dentale</div>
+            </div>
+            <!-- Review 3 -->
+            <div class="card card-green"
+                style="border-radius: 45px; padding: 40px; border: 2px solid var(--color-dark); box-shadow: 0 5px 0 var(--color-dark);">
+                <div style="color: var(--color-dark); font-size: 1.5rem; margin-bottom: 20px;">★★★★★</div>
+                <p style="margin-bottom: 30px;">"Ho rifatto tutti i denti sopra e sotto. Un cambiamento incredibile, mi
+                    sento 10 anni più giovane."</p>
+                <div style="font-weight: 700;">Giuseppe Verdi</div>
+                <div style="font-size: 0.9rem; opacity: 0.8;">Implantologia Totale</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contatti" class="contact-section"
+        style="padding: 60px; background-color: var(--color-light); border-radius: 45px; margin-bottom: 80px; border: 2px solid var(--color-dark); box-shadow: 0 5px 0 var(--color-dark);">
+        <div style="text-align: center; max-width: 600px; margin: 0 auto 40px auto;">
+            <h2>Prenota la tua prima visita</h2>
+            <p>Compila il modulo per essere ricontattato entro 24 ore.</p>
+        </div>
+
+        <!-- Success Alert -->
+        <div id="success-alert"
+            style="display: none; background-color: var(--color-primary); color: var(--color-text); padding: 20px; border-radius: 10px; margin-bottom: 20px; text-align: center; font-weight: 700; border: 2px solid var(--color-dark); box-shadow: 0 4px 0 var(--color-dark);">
+            ✅ Messaggio inviato con successo!
+        </div>
+
+        <form id="contactForm" class="contact-form" action="https://formsubmit.co/settim00@gmail.com" method="POST"
+            style="max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_autoresponse"
+                value="Grazie per averci contattato! Abbiamo ricevuto la tua richiesta e ti risponderemo entro 24 ore.">
+            <div style="display: flex; gap: 20px;">
+                <div style="flex: 1;">
+                    <label for="nome" style="display: block; margin-bottom: 8px; font-weight: 600;">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Il tuo nome"
+                        style="width: 100%; padding: 15px; border-radius: 10px; border: 1px solid var(--color-dark); font-family: inherit;">
+                </div>
+                <div style="flex: 1;">
+                    <label for="telefono" style="display: block; margin-bottom: 8px; font-weight: 600;">Telefono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Il tuo numero"
+                        style="width: 100%; padding: 15px; border-radius: 10px; border: 1px solid var(--color-dark); font-family: inherit;">
+                </div>
+            </div>
+            <div>
+                <label for="email" style="display: block; margin-bottom: 8px; font-weight: 600;">Email</label>
+                <input type="email" id="email" name="email" placeholder="La tua email"
+                    style="width: 100%; padding: 15px; border-radius: 10px; border: 1px solid var(--color-dark); font-family: inherit;">
+            </div>
+            <div>
+                <label for="messaggio" style="display: block; margin-bottom: 8px; font-weight: 600;">Messaggio
+                    (Opzionale)</label>
+                <textarea id="messaggio" name="messaggio" rows="4" placeholder="Come possiamo aiutarti?"
+                    style="width: 100%; padding: 15px; border-radius: 10px; border: 1px solid var(--color-dark); font-family: inherit; resize: vertical;"></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="align-self: flex-start; margin-top: 10px;">Invia
+                richiesta</button>
+        </form>
+    </section>
+
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/391234567890" target="_blank" class="whatsapp-float"
+        style="position: fixed; bottom: 30px; right: 30px; background-color: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 2px 2px 10px rgba(0,0,0,0.2); z-index: 1000; transition: transform 0.3s; border: 2px solid white;">
+        <svg width="35" height="35" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M17.472 14.382C17.112 14.382 16.752 14.382 16.392 14.382C16.392 14.382 16.392 14.382 16.392 14.382C16.032 14.382 15.672 14.382 15.312 14.382C15.132 14.382 14.952 14.382 14.772 14.382C14.772 14.382 14.772 14.382 14.772 14.382C14.412 14.382 14.052 14.382 13.692 14.382C13.692 14.382 13.692 14.382 13.692 14.382C13.512 14.382 13.332 14.202 13.152 14.022C12.792 13.662 12.432 13.302 12.072 12.942C11.532 12.402 10.992 11.862 10.452 11.322C9.55203 10.422 8.65203 9.52203 7.75203 8.62203C7.57203 8.44203 7.39203 8.26203 7.21203 8.08203C7.03203 7.90203 6.85203 7.72203 6.67203 7.54203C6.49203 7.36203 6.49203 7.00203 6.67203 6.82203C7.03203 6.46203 7.39203 6.10203 7.75203 5.74203C7.93203 5.56203 8.11203 5.38203 8.29203 5.20203C8.47203 5.02203 8.47203 4.84203 8.29203 4.66203C7.75203 3.40203 7.03203 2.14203 6.31203 0.882031C6.13203 0.522031 5.95203 0.342031 5.59203 0.342031C5.23203 0.342031 4.87203 0.342031 4.51203 0.522031C4.33203 0.702031 4.15203 0.882031 3.97203 1.06203C3.61203 1.42203 3.43203 1.78203 3.25203 2.32203C2.89203 3.40203 2.89203 4.66203 3.25203 5.92203C3.79203 8.26203 4.87203 10.422 6.49203 12.222C8.65203 14.742 11.352 16.542 14.412 17.622C15.672 18.162 16.932 18.342 18.372 18.162C18.912 17.982 19.452 17.802 19.812 17.442C19.992 17.262 20.172 17.082 20.352 16.902C20.532 16.722 20.712 16.542 20.892 16.362C21.072 16.182 21.072 16.002 20.892 15.822C20.532 15.102 19.992 14.382 19.632 13.662C19.272 12.942 18.912 12.222 18.552 11.502C18.372 11.142 18.192 10.962 17.832 10.962C17.472 10.962 17.292 11.142 17.112 11.322C16.752 11.682 16.392 12.042 16.032 12.402C15.852 12.582 15.672 12.582 15.492 12.402C14.952 12.222 14.412 11.862 13.872 11.502C13.332 11.142 12.792 10.782 12.432 10.242C12.072 9.70203 11.892 9.16203 11.712 8.62203C11.532 8.44203 11.532 8.26203 11.712 8.08203C12.072 7.72203 12.432 7.36203 12.792 7.00203C12.972 6.82203 13.152 6.64203 13.332 6.46203C13.512 6.28203 13.512 6.10203 13.332 5.92203C12.972 5.02203 12.432 4.12203 11.892 3.22203C11.352 2.32203 10.812 1.42203 10.272 0.522031C10.092 0.342031 9.91203 0.162031 9.55203 0.162031C9.19203 0.162031 9.01203 0.162031 8.65203 0.342031C8.29203 0.522031 8.11203 0.702031 7.75203 1.06203C7.57203 1.24203 7.39203 1.42203 7.21203 1.60203C7.03203 1.78203 6.85203 1.96203 6.67203 2.14203C6.49203 2.32203 6.31203 2.50203 6.13203 2.68203C6.13203 2.68203 5.95203 2.86203 5.95203 2.86203C5.59203 3.22203 5.41203 3.58203 5.23203 4.12203C4.87203 5.20203 4.87203 6.46203 5.23203 7.72203C5.77203 10.062 6.85203 12.222 8.47203 14.022C10.632 16.542 13.332 18.342 16.392 19.422C17.652 19.962 18.912 20.142 20.352 19.962C20.892 19.782 21.432 19.602 21.792 19.242C21.972 19.062 22.152 18.882 22.332 18.702C22.512 18.522 22.692 18.342 22.872 18.162C23.052 17.982 23.052 17.802 22.872 17.622C22.512 16.902 21.972 16.182 21.612 15.462C21.252 14.742 20.892 14.022 20.532 13.302C20.352 12.942 20.172 12.762 19.812 12.762C19.452 12.762 19.272 12.942 19.092 13.122C18.732 13.482 18.372 13.842 18.012 14.202C17.832 14.382 17.652 14.382 17.472 14.382Z"
+                fill="white" />
+        </svg>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo" style="color:white; fill:white;">
+                        <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.5 0L23.3253 6.25V18.75L12.5 25L1.67468 18.75V6.25L12.5 0Z" fill="white" />
+                        </svg>
+                        <span>ImpiantiFacili</span>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 ImpiantiFacili. Tutti i diritti riservati.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

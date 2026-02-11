@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grazie - ImpiantiFacili</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        .thank-you-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            background-color: var(--color-light);
+        }
+
+        .thank-you-card {
+            background-color: var(--color-white);
+            padding: 60px;
+            border-radius: var(--border-radius);
+            border: var(--border-width) solid var(--color-dark);
+            box-shadow: 0px var(--shadow-offset) 0px 0px var(--color-dark);
+            max-width: 600px;
+            width: 90%;
+        }
+
+        .icon-check {
+            width: 80px;
+            height: 80px;
+            background-color: var(--color-primary);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 30px;
+            border: 2px solid var(--color-dark);
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="thank-you-container">
+        <div class="thank-you-card">
+            <div class="icon-check">✓</div>
+            <h1>Grazie!</h1>
+            <p style="margin: 20px 0;">Abbiamo ricevuto la tua richiesta. Ti ricontatteremo entro 24 ore per confermare
+                la tua visita o fornirti le informazioni richieste.</p>
+            <a href="index.html" class="btn-primary">Torna alla Home</a>
+        </div>
+    </div>
+</body>
+
+</html>
