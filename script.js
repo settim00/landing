@@ -127,14 +127,35 @@ if (contactForm) {
                     alert('Si è verificato un errore. Riprova più tardi.');
                     submitBtn.innerText = originalBtnText;
                     submitBtn.disabled = false;
-                }
-            })
-            .catch(error => {
-                console.error('Error:', error);
-                alert('Si è verificato un errore di connessione.');
-                submitBtn.innerText = originalBtnText;
-                submitBtn.disabled = false;
-            });
+                });
     });
 }
 
+// Cookie Banner Logic
+const cookieBanner = document.getElementById('cookie-banner');
+const acceptBtn = document.getElementById('accept-cookies');
+const rejectBtn = document.getElementById('reject-cookies');
+
+// Check if user has already made a choice
+if (!localStorage.getItem('cookieConsent')) {
+    // Show banner after a short delay
+    setTimeout(() => {
+        cookieBanner.style.bottom = '0';
+    }, 1000);
+}
+
+if (acceptBtn) {
+    acceptBtn.addEventListener('click', () => {
+        localStorage.setItem('cookieConsent', 'accepted');
+        cookieBanner.style.bottom = '-100%';
+        // Here you would trigger analytics scripts if you had them
+    });
+}
+
+if (rejectBtn) {
+    rejectBtn.addEventListener('click', () => {
+        localStorage.setItem('cookieConsent', 'rejected');
+        cookieBanner.style.bottom = '-100%';
+    });
+}
+});
